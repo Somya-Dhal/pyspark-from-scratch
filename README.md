@@ -1,1 +1,2 @@
-# pyspark-from-scratch
+# PysparkUsage
+Usage of Pyspark along with Pandas data frame
